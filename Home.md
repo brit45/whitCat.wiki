@@ -55,3 +55,11 @@
 ```batch
    php Core/cmd.php destroy model name_model
 ```
+- list routes:
+```batch
+   php Core/cmd.php list router
+```
+- list configuration:
+```batch
+   php Core/cmd.php list config
+```
